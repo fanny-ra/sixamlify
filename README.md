@@ -16,7 +16,6 @@
 - 📝 **Bank Soal** → Mendukung berbagai tipe soal (pilihan ganda, esai, HOTS).
 - 🔐 **Autentikasi & Otorisasi** → Sistem login aman berbasis session/cookie/token.
 - 📊 **Dashboard Admin & Peserta** → Tampilan sesuai peran pengguna.
-- ⏱ **Real-time Monitoring** → Admin dapat memantau peserta ujian secara langsung.
 - ✅ **Hasil Ujian Otomatis** → Skor langsung dihitung setelah ujian selesai.
 - 🌐 **Cross Platform** → Bisa diakses melalui web browser maupun aplikasi mobile.
 
@@ -30,4 +29,3 @@
 
 ---
 
-## 📂 Struktur Project (contoh)
