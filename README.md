@@ -2,6 +2,11 @@
 
 **TenExam** adalah aplikasi **Computer Based Test (CBT)** modern yang dirancang untuk mendukung proses ujian berbasis komputer dengan performa cepat, antarmuka responsif, serta fitur yang mudah digunakan.
 
+## Link Figma!
+```bash
+https://www.figma.com/design/o1ppNJzmMbk9Y43ErYSS5F/Untitled?node-id=0-1&t=mYHfGCpvgtbGRJWz-1
+```
+
 ---
 
 ## 🚀 Teknologi Utama
